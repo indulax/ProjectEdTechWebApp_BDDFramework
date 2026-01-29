@@ -1,0 +1,195 @@
+2025-10-14 00:29:15,977 - INFO - Opening GUVI homepage
+2025-10-14 00:29:19,031 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:29:19,087 - INFO - Validate the Sigup button is visible after GUVi homepage is loaded
+2025-10-14 00:29:29,978 - INFO - Opening GUVI homepage
+2025-10-14 00:29:30,250 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:29:31,841 - INFO - Validating the home page title
+2025-10-14 00:29:41,152 - INFO - Opening GUVI homepage
+2025-10-14 00:29:42,936 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:29:43,032 - INFO - Verify the login button in home page is visible
+2025-10-14 00:29:43,717 - INFO - Click on the login button in homepage
+2025-10-14 00:29:49,340 - INFO - Validating the login page title
+2025-10-14 00:29:49,773 - INFO - Validating the login page url
+2025-10-14 00:30:00,269 - INFO - Opening GUVI homepage
+2025-10-14 00:30:01,482 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:30:01,522 - INFO - Verify the signup button in home page is visible
+2025-10-14 00:30:02,080 - INFO - Click on the signup button in homepage
+2025-10-14 00:30:07,170 - INFO - Validating the signup page title
+2025-10-14 00:30:07,586 - INFO - Validating the signup page url
+2025-10-14 00:30:17,426 - INFO - Opening GUVI homepage
+2025-10-14 00:30:18,750 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:30:18,781 - INFO - Verify the signup button in home page is visible
+2025-10-14 00:30:19,543 - INFO - Click on the signup button in homepage
+2025-10-14 00:30:24,531 - INFO - Validating the signup page title
+2025-10-14 00:30:24,983 - INFO - Validating the signup page url
+2025-10-14 00:30:25,391 - INFO - Verifying is sign up page loaded
+2025-10-14 00:30:35,795 - INFO - Opening GUVI homepage
+2025-10-14 00:30:37,065 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:30:37,127 - INFO - Verifying Courses option is visible
+2025-10-14 00:30:37,788 - INFO - Verifying Courses option is accessible
+2025-10-14 00:30:50,260 - INFO - Opening GUVI homepage
+2025-10-14 00:30:51,575 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:30:51,596 - INFO - Verifying LIVE Classes option is visible
+2025-10-14 00:30:52,228 - INFO - Verifying LIVE Classes option is accessible
+2025-10-14 00:31:02,831 - INFO - Opening GUVI homepage
+2025-10-14 00:31:04,273 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:31:04,313 - INFO - Verifying Practice option is visible
+2025-10-14 00:31:04,874 - INFO - Verifying Practice option is accessible
+2025-10-14 00:31:14,956 - INFO - Opening GUVI homepage
+2025-10-14 00:31:16,257 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:31:16,282 - INFO - Verifying Resources option is visible
+2025-10-14 00:31:16,878 - INFO - Verifying Resources option is accessible
+2025-10-14 00:31:26,636 - INFO - Opening GUVI homepage
+2025-10-14 00:31:28,338 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:31:28,460 - INFO - Verifying Products option is visible
+2025-10-14 00:31:29,192 - INFO - Verifying Products option is accessible
+2025-10-14 00:31:39,257 - INFO - Opening GUVI homepage
+2025-10-14 00:31:39,556 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 00:31:41,099 - INFO - Verifying the Dobby GUVI assistant is visible in Homepage
+2025-10-14 00:31:41,099 - INFO - Clicking on Dobby assistant
+2025-10-14 00:31:50,867 - INFO - Verifying the chat input textbox is visible in Dobby GUVI assistant
+2025-10-14 00:32:01,818 - INFO - Opening GUVI homepage
+2025-10-14 00:32:03,295 - INFO - Clicking on login button in Home page
+2025-10-14 00:32:10,650 - INFO - Entering email address
+2025-10-14 00:32:11,600 - INFO - Validating error message for invalid email input
+2025-10-14 00:32:21,990 - INFO - Opening GUVI homepage
+2025-10-14 00:32:23,363 - INFO - Clicking on login button in Home page
+2025-10-14 00:32:28,793 - INFO - Entering email address
+2025-10-14 00:32:30,918 - INFO - Validating error message for invalid email input
+2025-10-14 00:32:39,418 - INFO - Opening GUVI homepage
+2025-10-14 00:32:40,736 - INFO - Clicking on login button in Home page
+2025-10-14 00:32:47,277 - INFO - Entering email and password
+2025-10-14 00:32:48,540 - INFO - Validating error message for invalid credentials
+2025-10-14 00:32:56,962 - INFO - Opening GUVI homepage
+2025-10-14 00:32:57,261 - INFO - Clicking on login button in Home page
+2025-10-14 00:33:04,523 - INFO - Entering email and password
+2025-10-14 00:33:06,110 - INFO - Validating error message for invalid credentials
+2025-10-14 00:33:15,384 - INFO - Opening GUVI homepage
+2025-10-14 00:33:15,689 - INFO - Clicking on login button in Home page
+2025-10-14 00:33:22,303 - INFO - Entering email and password
+2025-10-14 00:33:24,303 - INFO - Validating error message for invalid credentials
+2025-10-14 00:33:34,931 - INFO - Opening GUVI homepage
+2025-10-14 00:33:36,294 - INFO - Clicking on login button in Home page
+2025-10-14 00:33:41,194 - INFO - Entering email and password
+2025-10-14 00:33:44,111 - INFO - Validating is login success with valid credentials
+2025-10-14 00:33:53,151 - INFO - Opening GUVI homepage
+2025-10-14 00:33:54,553 - INFO - Clicking on login button in Home page
+2025-10-14 00:34:00,484 - INFO - Entering email and password
+2025-10-14 00:34:03,897 - INFO - Validating is login success with valid credentials
+2025-10-14 00:34:04,257 - INFO - Validating navigation back to home page after sign out
+2025-10-14 11:01:12,481 - INFO - Opening GUVI homepage
+2025-10-14 11:01:24,554 - INFO - Waiting for the GUVI homepage to fully load
+2025-10-14 11:01:24,728 - INFO - Verify the login button in home page is visible
+2025-10-14 11:01:25,874 - INFO - Click on the login button in homepage
+2025-10-14 11:01:32,303 - INFO - Validating the login page title
+2025-10-14 11:01:32,738 - INFO - Validating the login page url
+2025-10-14 11:01:45,252 - INFO - Opening GUVI homepage
+2025-10-14 11:01:47,198 - INFO - Clicking on login button in Home page
+2025-10-14 11:01:56,488 - INFO - Entering email and password
+2025-10-14 11:02:02,389 - INFO - Validating is login success with valid credentials
+2026-01-29 13:08:25,277 - INFO - Opening GUVI homepage
+2026-01-29 13:08:27,543 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:08:27,606 - INFO - Validate the Sigup button is visible after GUVi homepage is loaded
+2026-01-29 13:09:04,710 - INFO - Opening GUVI homepage
+2026-01-29 13:09:07,419 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:09:08,068 - INFO - Validating the home page title
+2026-01-29 13:09:22,955 - INFO - Opening GUVI homepage
+2026-01-29 13:09:25,038 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:09:25,079 - INFO - Verify the login button in home page is visible
+2026-01-29 13:09:56,075 - INFO - Opening GUVI homepage
+2026-01-29 13:09:56,488 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:09:57,699 - INFO - Verify the signup button in home page is visible
+2026-01-29 13:10:28,702 - INFO - Opening GUVI homepage
+2026-01-29 13:10:30,773 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:10:30,802 - INFO - Verify the signup button in home page is visible
+2026-01-29 13:10:55,972 - INFO - Opening GUVI homepage
+2026-01-29 13:10:57,477 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:10:57,553 - INFO - Verifying Courses option is visible
+2026-01-29 13:11:22,116 - INFO - Opening GUVI homepage
+2026-01-29 13:11:22,465 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:11:24,066 - INFO - Verifying LIVE Classes option is visible
+2026-01-29 13:11:49,691 - INFO - Opening GUVI homepage
+2026-01-29 13:11:51,174 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:11:51,238 - INFO - Verifying Practice option is visible
+2026-01-29 13:12:16,815 - INFO - Opening GUVI homepage
+2026-01-29 13:12:18,209 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:12:18,228 - INFO - Verifying Resources option is visible
+2026-01-29 13:12:44,133 - INFO - Opening GUVI homepage
+2026-01-29 13:12:45,848 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:12:45,948 - INFO - Verifying Products option is visible
+2026-01-29 13:12:46,696 - INFO - Verifying Products option is accessible
+2026-01-29 13:13:11,437 - INFO - Opening GUVI homepage
+2026-01-29 13:13:13,217 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 13:13:13,232 - INFO - Verifying the Dobby GUVI assistant is visible in Homepage
+2026-01-29 13:13:13,232 - INFO - Clicking on Dobby assistant
+2026-01-29 13:13:38,996 - INFO - Opening GUVI homepage
+2026-01-29 13:13:41,562 - INFO - Clicking on login button in Home page
+2026-01-29 16:24:13,207 - INFO - Opening GUVI homepage
+2026-01-29 16:24:15,221 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:24:15,236 - INFO - Validate the Sigup button is visible after GUVi homepage is loaded
+2026-01-29 16:24:43,704 - INFO - Opening GUVI homepage
+2026-01-29 16:24:46,487 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:24:46,504 - INFO - Validating the home page title
+2026-01-29 16:25:51,816 - INFO - Opening GUVI homepage
+2026-01-29 16:25:53,829 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:25:53,877 - INFO - Validate the Sigup button is visible after GUVi homepage is loaded
+2026-01-29 16:26:23,176 - INFO - Opening GUVI homepage
+2026-01-29 16:26:24,997 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:26:25,130 - INFO - Validating the home page title
+2026-01-29 16:26:35,820 - INFO - Opening GUVI homepage
+2026-01-29 16:26:38,079 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:26:38,141 - INFO - Verify the login button in home page is visible
+2026-01-29 16:27:04,921 - INFO - Opening GUVI homepage
+2026-01-29 16:27:06,900 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:27:06,936 - INFO - Verify the signup button in home page is visible
+2026-01-29 16:27:35,050 - INFO - Opening GUVI homepage
+2026-01-29 16:27:37,057 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:27:37,559 - INFO - Verify the signup button in home page is visible
+2026-01-29 16:28:05,634 - INFO - Opening GUVI homepage
+2026-01-29 16:28:06,136 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:28:07,960 - INFO - Verifying Courses option is visible
+2026-01-29 16:28:35,109 - INFO - Opening GUVI homepage
+2026-01-29 16:28:36,920 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:28:36,947 - INFO - Verifying LIVE Classes option is visible
+2026-01-29 16:29:03,967 - INFO - Opening GUVI homepage
+2026-01-29 16:29:05,729 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:29:05,748 - INFO - Verifying Practice option is visible
+2026-01-29 16:29:33,614 - INFO - Opening GUVI homepage
+2026-01-29 16:29:35,536 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:29:35,568 - INFO - Verifying Resources option is visible
+2026-01-29 16:30:01,781 - INFO - Opening GUVI homepage
+2026-01-29 16:30:03,770 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:30:03,852 - INFO - Verifying Products option is visible
+2026-01-29 16:30:04,717 - INFO - Verifying Products option is accessible
+2026-01-29 16:30:30,253 - INFO - Opening GUVI homepage
+2026-01-29 16:30:32,006 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 16:30:32,030 - INFO - Verifying the Dobby GUVI assistant is visible in Homepage
+2026-01-29 16:30:32,031 - INFO - Clicking on Dobby assistant
+2026-01-29 16:30:59,542 - INFO - Opening GUVI homepage
+2026-01-29 16:31:01,576 - INFO - Clicking on login button in Home page
+2026-01-29 16:31:29,381 - INFO - Opening GUVI homepage
+2026-01-29 16:31:31,550 - INFO - Clicking on login button in Home page
+2026-01-29 16:31:58,535 - INFO - Opening GUVI homepage
+2026-01-29 16:32:00,661 - INFO - Clicking on login button in Home page
+2026-01-29 16:32:28,553 - INFO - Opening GUVI homepage
+2026-01-29 16:32:29,054 - INFO - Clicking on login button in Home page
+2026-01-29 16:32:58,362 - INFO - Opening GUVI homepage
+2026-01-29 16:32:58,985 - INFO - Clicking on login button in Home page
+2026-01-29 16:33:25,758 - INFO - Opening GUVI homepage
+2026-01-29 16:33:27,612 - INFO - Clicking on login button in Home page
+2026-01-29 16:33:59,641 - INFO - Opening GUVI homepage
+2026-01-29 16:34:01,525 - INFO - Clicking on login button in Home page
+2026-01-29 18:43:24,171 - INFO - Opening GUVI homepage
+2026-01-29 18:43:36,994 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 18:43:37,126 - INFO - Validate the Sigup button is visible after GUVi homepage is loaded
+2026-01-29 18:44:06,735 - INFO - Opening GUVI homepage
+2026-01-29 18:44:15,878 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 18:44:15,909 - INFO - Validating the home page title
+2026-01-29 18:44:26,776 - INFO - Opening GUVI homepage
+2026-01-29 18:44:36,988 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 18:44:37,225 - INFO - Verify the login button in home page is visible
+2026-01-29 18:45:04,968 - INFO - Opening GUVI homepage
+2026-01-29 18:45:16,349 - INFO - Waiting for the GUVI homepage to fully load
+2026-01-29 18:45:16,431 - INFO - Verify the signup button in home page is visible
+2026-01-29 18:45:43,059 - INFO - Opening GUVI homepage
+2026-01-29 18:46:12,713 - INFO - Opening GUVI homepage
